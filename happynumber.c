@@ -18,6 +18,9 @@ int main() {
                 else if (happy !=1 ) {
                         happy = add(happy);
                 }
+                else if (happy !=1 && happy == 4) {
+                        printf("Number is not happy");
+                }
         }
 
 }
